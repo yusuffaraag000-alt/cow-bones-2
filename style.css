@@ -1,0 +1,49 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top, #1a1a1a, #000);
+  color: #fff;
+  height: 100vh;
+  overflow: hidden;
+}
+
+#app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+#header {
+  padding: 15px 20px;
+  text-align: center;
+  background: linear-gradient(180deg, #111, #000);
+  border-bottom: 1px solid #222;
+}
+
+#header h1 {
+  font-size: 22px;
+  letter-spacing: 1px;
+}
+
+#header p {
+  font-size: 13px;
+  opacity: 0.7;
+  margin-top: 4px;
+}
+
+#viewer {
+  flex: 1;
+  position: relative;
+}
+
+/* موبايل */
+@media (max-width: 768px) {
+  #header h1 {
+    font-size: 18px;
+  }
+}
